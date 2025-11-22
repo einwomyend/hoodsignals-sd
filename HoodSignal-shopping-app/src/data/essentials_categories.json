@@ -1,0 +1,430 @@
+{
+  "categories": [
+    {
+      "name": "Water",
+      "notes": "EBT on bottled water only",
+      "items": [
+        {
+          "brand": "Crystal Geyser",
+          "type": "gallon jugs",
+          "ebtEligible": true
+        },
+        {
+          "brand": "Great Value",
+          "type": "purified water (cases)",
+          "ebtEligible": true
+        },
+        {
+          "brand": "Kroger",
+          "type": "purified water (cases)",
+          "ebtEligible": true
+        },
+        {
+          "brand": "Signature Select",
+          "type": "spring/purified (cases)",
+          "ebtEligible": true
+        },
+        {
+          "brand": "Good & Gather",
+          "type": "purified water (cases)",
+          "ebtEligible": true
+        },
+        {
+          "brand": "Member's Mark",
+          "type": "purified water (cases)",
+          "ebtEligible": true
+        },
+        {
+          "brand": "LifeStraw",
+          "type": "personal filter",
+          "ebtEligible": false
+        },
+        {
+          "brand": "Sawyer",
+          "type": "squeeze filter",
+          "ebtEligible": false
+        },
+        {
+          "brand": "Potable Aqua",
+          "type": "purification tablets",
+          "ebtEligible": false
+        }
+      ]
+    },
+    {
+      "name": "Shelf-Stable Proteins",
+      "items": [
+        {
+          "brand": "StarKist/Bumble Bee",
+          "type": "tuna",
+          "ebtEligible": true
+        },
+        {
+          "brand": "Swanson/Great Value",
+          "type": "canned chicken",
+          "ebtEligible": true
+        },
+        {
+          "brand": "Goya/Bush's/Kroger",
+          "type": "canned beans",
+          "ebtEligible": true
+        },
+        {
+          "brand": "Jif/Skippy/Good & Gather",
+          "type": "peanut butter",
+          "ebtEligible": true
+        },
+        {
+          "brand": "KIND/Clif/Member's Mark",
+          "type": "protein & energy bars",
+          "ebtEligible": true
+        },
+        {
+          "brand": "Wild Planet",
+          "type": "tuna/salmon",
+          "ebtEligible": true
+        }
+      ]
+    },
+    {
+      "name": "Staple Carbs",
+      "items": [
+        {
+          "brand": "Mahatma/Nishiki",
+          "type": "rice",
+          "ebtEligible": true
+        },
+        {
+          "brand": "Barilla/De Cecco/Great Value",
+          "type": "pasta",
+          "ebtEligible": true
+        },
+        {
+          "brand": "Quaker/Good & Gather",
+          "type": "oats",
+          "ebtEligible": true
+        },
+        {
+          "brand": "Mission/Kroger",
+          "type": "tortillas",
+          "ebtEligible": true
+        },
+        {
+          "brand": "Nabisco Premium/Ritz/Signature Select",
+          "type": "crackers",
+          "ebtEligible": true
+        },
+        {
+          "brand": "Knorr/Great Value",
+          "type": "quick sides",
+          "ebtEligible": true
+        }
+      ]
+    },
+    {
+      "name": "Cooking Oils & Fats",
+      "items": [
+        {
+          "brand": "Wesson/Crisco",
+          "type": "veg/canola oil",
+          "ebtEligible": true
+        },
+        {
+          "brand": "Bertolli/Filippo Berio",
+          "type": "olive oil",
+          "ebtEligible": true
+        },
+        {
+          "brand": "LouAna",
+          "type": "peanut/coconut oil",
+          "ebtEligible": true
+        },
+        {
+          "brand": "4th & Heart",
+          "type": "ghee",
+          "ebtEligible": true
+        },
+        {
+          "brand": "Great Value/365/Signature Select/Good & Gather/Member's Mark",
+          "type": "olive/avocado/veg oils",
+          "ebtEligible": true
+        }
+      ]
+    },
+    {
+      "name": "Baby Formula",
+      "items": [
+        {
+          "brand": "Enfamil",
+          "type": "formula",
+          "ebtEligible": true
+        },
+        {
+          "brand": "Similac",
+          "type": "formula",
+          "ebtEligible": true
+        },
+        {
+          "brand": "Gerber Good Start",
+          "type": "formula",
+          "ebtEligible": true
+        },
+        {
+          "brand": "Parent's Choice",
+          "type": "formula (Walmart)",
+          "ebtEligible": true
+        },
+        {
+          "brand": "Comforts",
+          "type": "formula (Kroger)",
+          "ebtEligible": true
+        },
+        {
+          "brand": "up & up",
+          "type": "formula (Target)",
+          "ebtEligible": true
+        },
+        {
+          "brand": "Mama Bear",
+          "type": "formula (Amazon)",
+          "ebtEligible": true
+        },
+        {
+          "brand": "Member's Mark",
+          "type": "formula (Sam's Club)",
+          "ebtEligible": true
+        }
+      ]
+    },
+    {
+      "name": "Diapers & Wipes",
+      "items": [
+        {
+          "brand": "Pampers",
+          "type": "diapers",
+          "ebtEligible": false
+        },
+        {
+          "brand": "Huggies",
+          "type": "diapers",
+          "ebtEligible": false
+        },
+        {
+          "brand": "Parent's Choice",
+          "type": "diapers/wipes (Walmart)",
+          "ebtEligible": false
+        },
+        {
+          "brand": "Comforts",
+          "type": "diapers/wipes (Kroger)",
+          "ebtEligible": false
+        },
+        {
+          "brand": "up & up",
+          "type": "diapers/wipes (Target)",
+          "ebtEligible": false
+        },
+        {
+          "brand": "Little Journey",
+          "type": "diapers/wipes (ALDI)",
+          "ebtEligible": false
+        },
+        {
+          "brand": "Mama Bear/Member's Mark",
+          "type": "diapers/wipes",
+          "ebtEligible": false
+        }
+      ]
+    },
+    {
+      "name": "Medications & First-Aid",
+      "items": [
+        {
+          "brand": "Tylenol/Advil",
+          "type": "pain relievers",
+          "ebtEligible": false
+        },
+        {
+          "brand": "Equate/up & up/Kroger/Member's Mark",
+          "type": "OTC generics (acetaminophen/ibuprofen)",
+          "ebtEligible": false
+        },
+        {
+          "brand": "Claritin/Zyrtec/Equate",
+          "type": "antihistamines",
+          "ebtEligible": false
+        },
+        {
+          "brand": "Pedialyte/Equate/Signature Care",
+          "type": "electrolyte solutions",
+          "ebtEligible": false
+        },
+        {
+          "brand": "Band-Aid/Equate/up & up",
+          "type": "bandages",
+          "ebtEligible": false
+        },
+        {
+          "brand": "Neosporin/Equate",
+          "type": "antibiotic ointment",
+          "ebtEligible": false
+        },
+        {
+          "brand": "Betadine/Hibiclens",
+          "type": "antiseptic/cleanser",
+          "ebtEligible": false
+        },
+        {
+          "brand": "Imodium/Pepto-Bismol/Equate",
+          "type": "GI relief",
+          "ebtEligible": false
+        }
+      ]
+    },
+    {
+      "name": "Hygiene & Sanitation",
+      "items": [
+        {
+          "brand": "Charmin/Scott/Great Value",
+          "type": "toilet paper",
+          "ebtEligible": false
+        },
+        {
+          "brand": "Signature Home/up & up/Great Value",
+          "type": "paper towels",
+          "ebtEligible": false
+        },
+        {
+          "brand": "Clorox/Lysol/Great Value",
+          "type": "wipes/bleach",
+          "ebtEligible": false
+        },
+        {
+          "brand": "Dawn/Great Value/up & up",
+          "type": "dish soap",
+          "ebtEligible": false
+        },
+        {
+          "brand": "Tide/Arm & Hammer/Great Value",
+          "type": "laundry detergent",
+          "ebtEligible": false
+        },
+        {
+          "brand": "Always/Tampax/up & up",
+          "type": "feminine care",
+          "ebtEligible": false
+        },
+        {
+          "brand": "Dove/Dial/Equate",
+          "type": "bar/body wash",
+          "ebtEligible": false
+        },
+        {
+          "brand": "Glad/Hefty/Great Value",
+          "type": "trash bags",
+          "ebtEligible": false
+        }
+      ]
+    },
+    {
+      "name": "Lighting & Power",
+      "items": [
+        {
+          "brand": "Energizer/Duracell",
+          "type": "batteries",
+          "ebtEligible": false
+        },
+        {
+          "brand": "Great Value",
+          "type": "AA/AAA batteries (Walmart)",
+          "ebtEligible": false
+        },
+        {
+          "brand": "Anker",
+          "type": "power banks",
+          "ebtEligible": false
+        },
+        {
+          "brand": "Goal Zero",
+          "type": "solar power",
+          "ebtEligible": false
+        },
+        {
+          "brand": "Black Diamond/Petzl",
+          "type": "headlamps",
+          "ebtEligible": false
+        },
+        {
+          "brand": "Maglite",
+          "type": "flashlights",
+          "ebtEligible": false
+        }
+      ]
+    },
+    {
+      "name": "Fuel & Simple Cooking",
+      "items": [
+        {
+          "brand": "Coleman",
+          "type": "1-lb propane/stoves",
+          "ebtEligible": false
+        },
+        {
+          "brand": "GasOne",
+          "type": "butane stoves/canisters",
+          "ebtEligible": false
+        },
+        {
+          "brand": "Jetboil/MSR",
+          "type": "compact stoves",
+          "ebtEligible": false
+        },
+        {
+          "brand": "Camp Chef",
+          "type": "tabletop stoves",
+          "ebtEligible": false
+        },
+        {
+          "brand": "OXO/Swing-A-Way",
+          "type": "manual can opener",
+          "ebtEligible": false
+        },
+        {
+          "brand": "Bic/UCO",
+          "type": "lighters/matches",
+          "ebtEligible": false
+        }
+      ]
+    },
+    {
+      "name": "Comms & Cash Handling",
+      "items": [
+        {
+          "brand": "Midland/Eton/Kaito/Sangean/FosPower",
+          "type": "hand-crank/NOAA radios",
+          "ebtEligible": false
+        },
+        {
+          "brand": "SentrySafe/Master Lock",
+          "type": "small lockboxes",
+          "ebtEligible": false
+        },
+        {
+          "brand": "Dri Mark",
+          "type": "counterfeit pens",
+          "ebtEligible": false
+        },
+        {
+          "brand": "Mead",
+          "type": "cash envelopes",
+          "ebtEligible": false
+        },
+        {
+          "brand": "ROLOWAY/ENGPOW",
+          "type": "fireproof document bags",
+          "ebtEligible": false
+        }
+      ]
+    }
+  ]
+}
